@@ -88,3 +88,18 @@ h2 {
     margin-left: 30px;
     font-size: 2rem;
 }
+
+#barraprogreso {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 0%;
+    height: 5px;
+
+    background-color: #ff4d4d;
+
+    z-index: 9999;
+
+    transition: width 0.1s linear;
+}
