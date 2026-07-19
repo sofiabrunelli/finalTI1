@@ -220,6 +220,18 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 });
 
+window.addEventListener("scroll", function () {
+
+    let scroll = document.documentElement.scrollTop;
+
+    let alturaPagina = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+
+    let porcentaje = (scroll / alturaPagina) * 100;
+
+    document.getElementById("barraprogreso").style.width = porcentaje + "%";
+
+});
+
 cargarNoticiasIniciales();
 renderizarNoticias();
 renderizarDeportes();
