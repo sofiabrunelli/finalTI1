@@ -52,6 +52,9 @@ function renderizarDeportes() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
+                <button class="btn-favorito">
+                    ❤︎
+                </button>
             </article>
         `;
     });
@@ -75,6 +78,9 @@ function renderizarMusica() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
+                <button class="btn-favorito">
+                    ❤︎
+                </button>
             </article>
         `;
     });
@@ -98,6 +104,9 @@ function renderizarGaming() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
+                <button class="btn-favorito">
+                    ❤︎
+                </button>
             </article>
         `;
     });
@@ -121,6 +130,9 @@ function renderizarChisme() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
+                <button class="btn-favorito">
+                    ❤︎
+                </button>
             </article>
         `;
     });
@@ -144,6 +156,9 @@ function renderizarModa() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
+                <button class="btn-favorito">
+                    ❤︎
+                </button>
             </article>
         `;
     });
@@ -220,17 +235,10 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 });
 
-window.addEventListener("scroll", function () {
 
-    let scroll = document.documentElement.scrollTop;
 
-    let alturaPagina = document.documentElement.scrollHeight - document.documentElement.clientHeight;
 
-    let porcentaje = (scroll / alturaPagina) * 100;
 
-    document.getElementById("barraprogreso").style.width = porcentaje + "%";
-
-});
 
 cargarNoticiasIniciales();
 renderizarNoticias();
