@@ -88,3 +88,15 @@ h2 {
     margin-left: 30px;
     font-size: 2rem;
 }
+
+.btn-favorito{
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-favorito:hover{
+    transform: scale(1.2);
+}
