@@ -164,7 +164,6 @@ function renderizarModa() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
-                <button class="btn-favorito">
                 <button 
                 class="btn-favorito"
                 data-titulo="${noticia.titulo}">

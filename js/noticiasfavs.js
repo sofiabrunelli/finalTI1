@@ -46,7 +46,7 @@ function renderizarFavoritos() {
     });
 
     if (noticiasFavoritas.length === 0) {
-        contenedor.innerHTML = "<p>No agregaste ninguna noticia a favoritos.</p>";
+        contenedor.innerHTML = "<p>Marca el ♡ en tus noticias favs para verlas aca!</p>";
         return;
     }
 
