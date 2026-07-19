@@ -90,9 +90,9 @@ h2 {
 }
 
 .btn-favorito{
-    background: transparent;
+    background: hotpink;
     border: none;
-    font-size: 28px;
+    font-size: 30px;
     cursor: pointer;
     transition: transform 0.2s;
 }
