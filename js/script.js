@@ -258,6 +258,7 @@ renderizarMusica();
 renderizarChisme();
 renderizarGaming();
 renderizarModa();
+renderizarFavoritos();
 iniciarModoOscuro();
 cargarCotizacionDolar();
 iniciarBuscador();

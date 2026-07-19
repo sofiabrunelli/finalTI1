@@ -31,9 +31,37 @@ function alternarFavorito(titulo) {
 }
 
 function renderizarFavoritos() {
+    const contenedor = document.getElementById("favoritos-container");
 
+    if (!contenedor) return;
 
+    contenedor.innerHTML = "";
+
+    const favoritos = obtenerFavoritos();
+
+    const noticias = JSON.parse(localStorage.getItem("noticias")) || [];
+
+    const noticiasFavoritas = noticias.filter(function(noticia) {
+        return favoritos.includes(noticia.titulo);
+    });
+
+    if (noticiasFavoritas.length === 0) {
+        contenedor.innerHTML = "<p>No agregaste ninguna noticia a favoritos.</p>";
+        return;
+    }
+
+    noticiasFavoritas.forEach(function(noticia) {
+
+        contenedor.innerHTML += `
+            <article class="noticia">
+                <img src="${noticia.imagen}" alt="${noticia.titulo}">
+                <h3>${noticia.titulo}</h3>
+                <p>${noticia.descripcion}</p>
+            </article>
+        `;
+    });
 }
+
 
 function iniciarBotonesFavoritos() {
     const botones = document.querySelectorAll(".btn-favorito");
@@ -47,6 +75,8 @@ function iniciarBotonesFavoritos() {
             alternarFavorito(titulo);
 
             boton.textContent = esFavorito(titulo) ? "❤︎" : "♡";
+
+            renderizarFavoritos();
 
         });
 
