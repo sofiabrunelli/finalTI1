@@ -52,8 +52,10 @@ function renderizarDeportes() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
-                <button class="btn-favorito">
-                    ❤︎
+                <button 
+                class="btn-favorito"
+                data-titulo="${noticia.titulo}">
+                ${esFavorito(noticia.titulo) ? "❤︎" : "♡"}
                 </button>
             </article>
         `;
@@ -78,8 +80,10 @@ function renderizarMusica() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
-                <button class="btn-favorito">
-                    ❤︎
+                <button 
+                class="btn-favorito"
+                data-titulo="${noticia.titulo}">
+                ${esFavorito(noticia.titulo) ? "❤︎" : "♡"}
                 </button>
             </article>
         `;
@@ -104,8 +108,10 @@ function renderizarGaming() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
-                <button class="btn-favorito">
-                    ❤︎
+                <button 
+                class="btn-favorito"
+                data-titulo="${noticia.titulo}">
+                ${esFavorito(noticia.titulo) ? "❤︎" : "♡"}
                 </button>
             </article>
         `;
@@ -130,8 +136,10 @@ function renderizarChisme() {
                 <img src="${noticia.imagen}" alt="${noticia.titulo}" onerror="this.src='https://placehold.co/400x200?text=Sin+imagen'">
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
-                <button class="btn-favorito">
-                    ❤︎
+                <button 
+                class="btn-favorito"
+                data-titulo="${noticia.titulo}">
+                ${esFavorito(noticia.titulo) ? "❤︎" : "♡"}
                 </button>
             </article>
         `;
@@ -157,7 +165,10 @@ function renderizarModa() {
                 <h3>${noticia.titulo}</h3>
                 <p>${noticia.descripcion}</p>
                 <button class="btn-favorito">
-                    ❤︎
+                <button 
+                class="btn-favorito"
+                data-titulo="${noticia.titulo}">
+                ${esFavorito(noticia.titulo) ? "❤︎" : "♡"}
                 </button>
             </article>
         `;
@@ -250,3 +261,4 @@ renderizarModa();
 iniciarModoOscuro();
 cargarCotizacionDolar();
 iniciarBuscador();
+iniciarBotonesFavoritos();

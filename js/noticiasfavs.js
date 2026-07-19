@@ -35,5 +35,20 @@ function renderizarFavoritos() {
 
 }
 
-//falta editar td
+function iniciarBotonesFavoritos() {
+    const botones = document.querySelectorAll(".btn-favorito");
 
+    botones.forEach(function(boton) {
+
+        boton.addEventListener("click", function() {
+
+            const titulo = boton.dataset.titulo;
+
+            alternarFavorito(titulo);
+
+            boton.textContent = esFavorito(titulo) ? "❤︎" : "♡";
+
+        });
+
+    });
+}
